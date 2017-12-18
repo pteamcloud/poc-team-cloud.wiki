@@ -1,22 +1,15 @@
+| Version | DATE | AUTHORS | DESCRIPTION |
+|-------------------------------------------------------|
+| 0.1 | 14/12/2017 | Visquis M & Boris M | Initiate DAT |
 
-VERSION
-DATE
-AUTHORS
-DESCRIPTION
-0.1
-14/12/2017
-Visquis M & Boris M
-Initiate DAT
-
-
-
-General presentation
+* General presentation
 
 This document describes the global architecture of PTC.
+
 Following are the main sections / stacks of that architecture:
 
+** ADMIN
 
-ADMIN
 This section contains our administration server and our CI/CD (Continuous Integration / Continuous Delivery ) server.
 
 To log in to the others stacks, users should first logged in to the admin server then connect remotely to another servers.
@@ -53,42 +46,6 @@ By the customers interface: it is through this interface that the PTC services w
 The production stack will use the following network: 10.10.4.0/24.
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Architecture
+# 2. Architecture
 
 
