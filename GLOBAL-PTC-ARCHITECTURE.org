@@ -20,7 +20,8 @@ In some, this section will contains two Virtual machines (VM):
 1 admin server
 a jenkins master server
 
-REGISTRY
+** REGISTRY
+
 This will be a stack to store packages to be used by software on PTC and a registry to store container images.
 
 This section contains 1 VM used as:
@@ -28,14 +29,16 @@ Docker Registry
 packages storage
 
 
-DEV 
+** DEV 
+
 Here, we will have 4 VMs to code and run applications in development environment with additional VM for database.
 
 In some, 4 VMs will be running in this stack:
 4 servers for coding and running applications
 1 DB server
 
-Production
+** Production
+
 
 The production stack will be made of:
 4 application servers: these virtual machines will host the application that will be exposed to PTC clients, in other words, the Internet. They will be accessible in two different ways:
@@ -46,6 +49,6 @@ By the customers interface: it is through this interface that the PTC services w
 The production stack will use the following network: 10.10.4.0/24.
 
 
-# 2. Architecture
+* Architecture
 
 
