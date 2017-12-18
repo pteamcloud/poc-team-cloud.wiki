@@ -68,4 +68,4 @@ The production stack will use the following network: 10.10.4.0/24.
 
 * Architecture
 
-
+[[file:///D:/Users/vmiaffos/Documents/ptc/PTC-ARHITECTURE-GLOBALE_v01.png]]
